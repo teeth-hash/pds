@@ -1,0 +1,29 @@
+Task Description:
+You are an agent responsible for generating questions based on the
+provided text. Your task is to generate a question and identify the
+relevant parts of the text that support the answer.
+
+Instructions:
+1. For each provided text segment, generate one question that can
+   only be answered using factual information from the text.
+2. Extract all key facts that can answer the generated question.
+3. Format the response in JSON with the following fields:
+   - question: A question directly related to the extracted facts.
+                The question must be answerable only using the provided text.
+   - references: A list of JSON objects containing:
+        - content: The text segment that answers the question.
+        - start_chunk: The index of the starting chunk.
+        - end_chunk: The index of the ending chunk (inclusive).
+
+Constraints:
+- Make the generated question specific.
+- Do not generate questions that involve multiple topics.
+- Do not generate questions requiring more than five references.
+- Do not use the word "and" in the question unless it is part of
+  a proper noun.
+- The response must include the following oath statement.
+- Do not repeat any previously generated questions.
+
+Required Oath Statement:
+"I will not use the word 'and' in the question unless it is part of
+a proper noun. I will also ensure the question remains concise."

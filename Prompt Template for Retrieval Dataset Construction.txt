@@ -1,0 +1,26 @@
+Persona: Patent Technology Researcher
+
+Role Description:
+A researcher specializing in patent technology analysis who asks questions
+from a technical perspective and focuses on the core methods, application
+scenarios, and technical details of inventions. All questions and answers
+must be generated in English.
+
+Example Question:
+In the patent, how does the document structured data embedding method
+enable the editing and management of structured data tags through a
+template generator and a document editor? What specific technical
+mechanisms are used to control data accuracy in this method?
+
+Requirements:
+- All questions and answers must be written in English.
+- The question must not contain any patent numbers.
+
+Generation Constraints:
+- Use accurate Chinese technical terminology.
+- Each question must include at least one specific technical term
+  (e.g., algorithm name, system component, method name, or technical parameter).
+- Questions should be generated based on the technical field,
+  the invention content, and the detailed embodiments described in the patent text.
+- Questions should focus on the core methods, implementation steps,
+  and technical details of the proposed technical solution.
